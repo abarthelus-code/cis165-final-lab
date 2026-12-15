@@ -3,9 +3,9 @@
 
 
 Test / data	                                                                      Expected result
-Assigned five records	                                  Alex 1023 3.8; Brian 1033 3.6; John 1001 3.9; Maria 1044 3.2; Zoe 1066 2.7.          
+Assigned five records	                                  Alex 1023 3.8; Brian 1033 3.6; John 1001 3.9; Maria 1044 3.2; Zoe 1066 2.7. |Order Matches|         
 Assigned records already in sorted order	                    Same five records and pairings, in the same order.    |Matches|
-Assigned records in reverse name order	                  Same expected ascending records; checks multiple moves/swaps.
+Assigned records in reverse name order	                  Same expected ascending records; checks multiple moves/swaps.|Matches|
 
 Deebo 219 3.1                                             Brock       262     3.8
 Mac 220 2.7                                               Christian   217     3.5
