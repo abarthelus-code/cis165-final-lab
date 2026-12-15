@@ -41,6 +41,7 @@ How do you ensure an already sorted file and a reverse-ordered file both work?
 
 How do fstream, setw, your working directory, and the file-open checks affect the result? If you attempt the optional average, show its calculation.
 - Fstream lets it open the file student.txt, setw makes the columns line up and the working directory allows it to create sorted_student.txt.
+  the file open check affects the result because if there isn't a file it will display a error message.
 
 To run code open file in onlineGDB put on c++ and attach the file of student records then click "Run". 
   
